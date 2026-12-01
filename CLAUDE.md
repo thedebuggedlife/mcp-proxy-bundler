@@ -74,6 +74,6 @@ These are declared preferences; they override the superpowers skills' defaults.
 - **Finishing a branch:** always push and open a PR; never merge into `main` locally. The PR
   title must be the conventional squash subject (see *Releases*), since that alone decides what
   releases. Commits on the branch use non-release types (`test:`, `refactor:`, `docs:`, `chore:`…).
-  Archiving the worktree is done through Paseo, and deletes the branch — push first.
+  Archive the worktree through Paseo, then delete the merged branch.
 - **Specs** go in `docs/specs/YYYY-MM-DD-<feature>.md`, committed as `docs:` on the feature branch.
 - **Plans** and other agent workflow artifacts **never** get committed into the tree.
