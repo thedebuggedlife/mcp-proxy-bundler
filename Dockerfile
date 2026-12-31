@@ -1,7 +1,7 @@
 ARG MCP_IMAGE=scratch
 
 # Literal, digest-pinned upstreams: single-sourced for Renovate and the build scripts' version parse.
-FROM ghcr.io/sigbit/mcp-auth-proxy:v2.11.5@sha256:33106c0182f89018e595d4ce7067885f42e7fa70886c280a72aa3b593f55cf7d AS proxy
+FROM ghcr.io/sigbit/mcp-auth-proxy:v2.12.0@sha256:c1b4464bd8d4aacc3a24110d4c2dcda8fdbb79ab85207f252df3f53d37acc001 AS proxy
 FROM node:26.12.1-slim@sha256:94816674c62774da0d099a947bf4613b9e1972a2733abd0d0cd80e795f8411d0 AS node-upstream
 FROM mcr.microsoft.com/dotnet/aspnet:10.0.16-noble@sha256:482bca7e7729e4a3231f67968b91a9ae167943e8d9f1c9b3e8f4ec0216c3afeb AS dotnet-upstream
 # Artifact carrier for image-distributed MCPs; the real pin lives in mcps/<name>/upstream.Dockerfile.
